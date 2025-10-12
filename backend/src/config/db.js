@@ -7,6 +7,6 @@ export const connectDB = async () =>  {
         console.log("MONGOOB CONNECTED SUCCESSLLY!");
     } catch (error){
         console.error("Error connecting to MONGOOB", error);
-        process.exit(1); //exit with failure 
+        process.exit(1) //exit with failure 
     }
 };
